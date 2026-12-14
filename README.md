@@ -5,6 +5,7 @@
 ## 頁面
 - `index.html`：首頁
 - `pages/characters.html`：角色設定（麥駝、小芯、綠綠）
+- `pages/ip-application.html`：IP 應用（環保文創、教育桌遊、數位貼圖、AR 體驗）
 - `ar/index.html`：AR 互動體驗（概念原型，模擬掃描流程）
 
 ## 本地瀏覽
