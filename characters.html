@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>角色設定｜麥駝 IP × AR 互動網站</title>
+<style>
+  :root { --sand:#D8B26E; --sand-light:#F6EBD2; --mint:#7FD1AE; --mint-light:#E8F7EF; --tech:#3A6EA5; --ink:#2B3B36; --bg:#F8F3E8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  .wrap { max-width:980px; margin:0 auto; padding:24px 16px 48px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--tech); margin-bottom:8px; flex-wrap:wrap; gap:6px; }
+  .topbar a { color:var(--tech); }
+  .tag { background:var(--tech); color:#fff; padding:3px 12px; border-radius:999px; }
+  .hero { background:linear-gradient(120deg,var(--mint-light),var(--sand-light)); border-radius:28px; padding:28px; display:grid; grid-template-columns:1.1fr .9fr; gap:20px; align-items:center; }
+  .hero h1 { margin:0 0 8px; font-size:28px; }
+  .hero img { width:100%; max-width:280px; display:block; margin:0 auto; }
+  .slogan { display:inline-block; font-weight:700; color:var(--tech); background:#fff; padding:6px 14px; border-radius:999px; font-size:14px; }
+  h2 { margin:28px 0 12px; font-size:20px; }
+  .char { background:#fff; border-radius:22px; padding:22px; margin-bottom:18px; box-shadow:0 4px 14px rgba(0,0,0,.05); display:grid; grid-template-columns:220px 1fr; gap:20px; align-items:start; }
+  .char.reverse { grid-template-columns:1fr 220px; }
+  .char.reverse .pic { order:2; }
+  .char .pic { background:var(--sand-light); border-radius:18px; padding:10px; text-align:center; }
+  .char .pic img { width:100%; max-height:220px; object-fit:contain; }
+  .char h3 { margin:0 0 4px; font-size:22px; color:var(--tech); }
+  .char .en { font-size:13px; color:#6B7B76; margin-bottom:10px; }
+  .char dl { margin:0; display:grid; grid-template-columns:90px 1fr; gap:6px 10px; font-size:14px; }
+  .char dt { font-weight:700; color:var(--ink); }
+  .char dd { margin:0; }
+  .char .chip { display:inline-block; font-size:12px; background:var(--mint-light); padding:2px 10px; border-radius:999px; margin:2px 4px 2px 0; }
+  .world { background:var(--mint-light); border-radius:22px; padding:20px; font-size:15px; }
+  .palette { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .swatch { background:#fff; border-radius:16px; padding:12px; font-size:13px; box-shadow:0 4px 14px rgba(0,0,0,.05); }
+  .swatch i { display:block; height:56px; border-radius:12px; margin-bottom:8px; }
+  .footnote { margin-top:28px; font-size:12px; color:#6B7B76; text-align:center; }
+  @media (max-width:760px) {
+    .hero, .char, .char.reverse { grid-template-columns:1fr; }
+    .char.reverse .pic { order:0; }
+    .palette { grid-template-columns:1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <a href="../index.html">← 回首頁</a>
+    <span class="tag">概念原型・模擬展示</span>
+  </div>
+
+  <section class="hero">
+    <div>
+      <h1>角色設定</h1>
+      <p>麥駝與他的夥伴，是這個 IP 的核心。三個角色分別承擔「故事主角」、「知識傳遞者」與「成長象徵」的功能。</p>
+      <span class="slogan">小小的麥穗，大大的綠色夢想</span>
+    </div>
+    <img src="../assets/hero.png" alt="麥駝主視覺">
+  </section>
+
+  <h2>主要角色</h2>
+
+  <article class="char">
+    <div class="pic"><img src="../assets/front.png" alt="麥駝正面"></div>
+    <div>
+      <h3>麥駝</h3>
+      <div class="en">Mai-Tuo ｜ 主角</div>
+      <dl>
+        <dt>定位</dt><dd>品牌主角，串連所有 IP 應用的核心角色。</dd>
+        <dt>外型</dt><dd>Q 版沙金色小駱駝，梨形頭部、深棕色大眼；駝峰長出麥穗與嫩芽；背著內嵌太陽能薄膜的再生布料背包。</dd>
+        <dt>個性</dt><dd>沉穩、好奇、有耐心。說話慢條斯理，遇到新事物會兩眼發亮。</dd>
+        <dt>背景</dt><dd>出生於麥田與老磨坊之間，聽著機器聲長大。某天風中飄來遠方城市電腦運轉的聲音，於是背起背包，踏上從麥香到永續的旅程。</dd>
+        <dt>口頭禪</dt><dd>「慢慢來，東西都會長大。」</dd>
+        <dt>代表意義</dt><dd>駱駝耐力十足、懂得儲存資源，對應企業的永續精神與長期主義。</dd>
+      </dl>
+      <div style="margin-top:10px;">
+        <span class="chip">ESG 永續</span><span class="chip">時尚美學</span><span class="chip">智慧科技</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="char reverse">
+    <div>
+      <h3>小芯</h3>
+      <div class="en">Xiao-Xin ｜ 夥伴・溝通者</div>
+      <dl>
+        <dt>定位</dt><dd>麥駝的夥伴，負責把知識說得好懂，是 IP 進入教育與數位內容的主要角色。</dd>
+        <dt>外型</dt><dd>駝峰上一隻會發光的小型晶片鳥，翅膀形狀像電路板。</dd>
+        <dt>個性</dt><dd>活潑、愛發問，常把複雜的概念用生活化的比喻說出來。</dd>
+        <dt>常用場域</dt><dd>「小芯說永續」短影片、教育桌遊的 ESG 知識卡。</dd>
+        <dt>代表意義</dt><dd>科技與知識的傳遞，讓智慧科技轉化為大眾可理解的語言。</dd>
+      </dl>
+    </div>
+    <div class="pic"><img src="../assets/side.png" alt="角色側面，含晶片與背包"></div>
+  </article>
+
+  <article class="char">
+    <div class="pic"><img src="../assets/back.png" alt="麥駝背面，含回收標章"></div>
+    <div>
+      <h3>綠綠</h3>
+      <div class="en">Lü-Lü ｜ 成長象徵</div>
+      <dl>
+        <dt>定位</dt><dd>長在麥駝駝峰上的嫩芽，象徵 ESG 行動的累積。</dd>
+        <dt>成長階段</dt><dd>種子 → 嫩芽 → 小苗 → 麥穗，對應使用者完成的永續任務數量。</dd>
+        <dt>功能</dt><dd>在 AR 互動中作為任務進度的視覺回饋；也可用於文創商品的成長貼紙或集點設計。</dd>
+        <dt>代表意義</dt><dd>每一個小行動，都會讓永續的種子慢慢長大。</dd>
+      </dl>
+    </div>
+  </article>
+
+  <h2>角色世界觀</h2>
+  <div class="world">
+    <b>麥穗之城</b>：融合舊式磨坊與未來智慧城市的地方。紅磚磨坊旁邊立著玻璃帷幕大樓，屋頂種滿植物，街上跑著自動化的運輸車。麥駝的旅程從磨坊的麥田出發，走到科技園區的雲端機房，途中會遇見「如何讓舊技術與新的永續需求共存」這類挑戰。
+  </div>
+
+  <h2>色彩設定</h2>
+  <div class="palette">
+    <div class="swatch"><i style="background:#D8B26E"></i><b>沙金</b><br>#D8B26E<br>身體、主色</div>
+    <div class="swatch"><i style="background:#F6EBD2"></i><b>淺金</b><br>#F6EBD2<br>麥穗、底色</div>
+    <div class="swatch"><i style="background:#7FD1AE"></i><b>薄荷綠</b><br>#7FD1AE<br>永續、嫩芽、邊線</div>
+    <div class="swatch"><i style="background:#3A6EA5"></i><b>科技藍</b><br>#3A6EA5<br>太陽能板、晶片</div>
+  </div>
+
+  <p class="footnote">角色設定以麥駝三視圖設計稿與企劃書為準。未來若有新角色，請依同樣結構新增於本頁。</p>
+</div>
+</body>
+</html>
